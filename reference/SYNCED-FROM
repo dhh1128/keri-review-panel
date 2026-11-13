@@ -1,5 +1,5 @@
 source:  keri-bible
-commit:  7036a54
-date:    2026-11-03
-subject: Chapter 12: healthKERI's peer ESSR, and An's paper read
+commit:  12f2db8
+date:    2026-11-12
+subject: cron: send failure mail to daniel.hardman@gmail.com
 path:    /home/daniel/code/me/keri-bible
