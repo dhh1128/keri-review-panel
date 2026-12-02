@@ -1,5 +1,5 @@
 source:  keri-bible
-commit:  12f2db8
-date:    2026-11-12
-subject: cron: send failure mail to daniel.hardman@gmail.com
+commit:  eebc2ad
+date:    2026-11-19
+subject: README: show how to use the skill for design and review, not only questions
 path:    /home/daniel/code/me/keri-bible
