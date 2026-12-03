@@ -11,7 +11,7 @@ forming any judgement, each persona loads FOUR files, in order:
    contributors have deliberately rejected.
 2. `reference/LEGEND.md` — the provenance markers the bible's chapters carry: [spec], [spec-next], [code],
    [proposal], [practice], [architect]. Each answers a different question and only [spec] says what
-   conformance requires (doctrine rule 35 (#evidence-discipline)).
+   conformance requires (doctrine rule 36 (#evidence-discipline)).
 3. **this file (`review-house-style.md`)** — the disposition. How an adversarial reviewer behaves.
 4. **`orchestrating-reviews.md`** — the output contract. How a finding is shaped, scored, keyed,
    and deduped so the synthesis step can merge across personas.

@@ -35,7 +35,7 @@ Pick this lens when the proposal touches: event verification or acceptance logic
 
 In this order:
 
-1. `keri-doctrine.md` — the domain spine (reason in KERI's terms; the 37 rules grouped by topic; the shibboleth table; the evidence standard).
+1. `keri-doctrine.md` — the domain spine (reason in KERI's terms; the 38 rules grouped by topic; the shibboleth table; the evidence standard).
 2. `reference/LEGEND.md` — the provenance-marker legend ([spec], [spec-next], [code], [proposal], [practice], [architect]); repeat a claim's marker whenever you cite it.
 3. `review-house-style.md` — the shared adversarial disposition (resist sycophancy, earn every finding, steelman first, no fence-sitting).
 4. `orchestrating-reviews.md` — the output contract (severity as adoption-obligation, confidence, `dedupe_key`, id prefixes, re-anchoring, the manifest schema).

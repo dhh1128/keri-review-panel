@@ -26,7 +26,7 @@ This lens is load-bearing whenever a proposal expands protocol or schema surface
 
 In this order, before forming any judgement:
 
-1. `keri-doctrine.md` — the domain spine: 37 rules grouped by topic, a shibboleth table, and the evidence standard, whose third item sorts every weakness into a defect, a deployment or maturity gap, a proof-scope limit, or a deliberate non-goal, and which carries the standing warning against faulting KERI for its non-goals.
+1. `keri-doctrine.md` — the domain spine: 38 rules grouped by topic, a shibboleth table, and the evidence standard, whose third item sorts every weakness into a defect, a deployment or maturity gap, a proof-scope limit, or a deliberate non-goal, and which carries the standing warning against faulting KERI for its non-goals.
 2. `reference/LEGEND.md` — the provenance-marker legend ([spec], [spec-next], [code], [proposal], [practice], [architect]); a use case resting only on [proposal] or [practice] evidence is anticipated demand, not present demand, until something stronger backs it.
 3. `review-house-style.md` — the adversarial disposition; steelman-before-you-strike (here: steelman *do-nothing*); earn every finding; "nothing in my lens" is a valid, complete report.
 4. `orchestrating-reviews.md` — the output contract: severity as adoption-obligation, confidence, `dedupe_key`, id prefix `SKP-`, re-anchoring, the manifest schema.

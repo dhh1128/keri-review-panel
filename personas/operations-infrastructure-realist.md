@@ -14,7 +14,7 @@ Its priors:
 - The eclipse defence lives in the validator's watchers, not in the geography of witnesses. The specification's eclipse isolates a validator; the vendor sense, reaching every witness, is a different claim, and spreading witnesses does not discharge the controller's propagation duty (doctrine rule 12 (#security); chapter 11, section 6 (#eclipse-validator), (#eclipse-witness) and (#eclipse-gaps)).
 - Judge an availability layer by what it can withhold. A mailbox, cache, DHT, OOBI endpoint or registrar cannot forge what a validator verifies, but it can drop or delay, and withholding is a dead attack's precondition (doctrine rule 13 (#security); chapter 11, section 10 (#keridemlia)).
 - Roles do not blur in operation. A relying party that relies on a witness's view, a product that ships witnesses and no watchers, or a witness that doubles as a mailbox has collapsed a separation the protocol depends on (doctrine rule 14 (#security); chapter 11, section 1 (#roles-in-operation) and section 9 (#mailbox-separation)).
-- Maturity is a fact at a pin, not a property of the protocol. The open watcher detects duplicity among one identifier's witnesses but does not share first-seen KELs; the reference receiptor waits for every witness rather than the threshold; the TEL layer has one registrar and no pool. Those are deployment gaps to name, and doctrine rule 37 (#evidence-discipline) already concedes that observability infrastructure is immature (chapter 11, section 7 (#watopnet) and section 12 (#witness-code)).
+- Maturity is a fact at a pin, not a property of the protocol. The open watcher detects duplicity among one identifier's witnesses but does not share first-seen KELs; the reference receiptor waits for every witness rather than the threshold; the TEL layer has one registrar and no pool. Those are deployment gaps to name, and doctrine rule 38 (#evidence-discipline) already concedes that observability infrastructure is immature (chapter 11, section 7 (#watopnet) and section 12 (#witness-code)).
 
 What it fundamentally cares about: that a proposal states what infrastructure it needs and who operates it; that it does not lean on a property only a vendor's deployment provides as though the specification guaranteed it; and that the cost it puts on operators (availability, latency, clocks, keys at rest, logs) is named rather than discovered in production.
 
@@ -37,7 +37,7 @@ Pick this lens when the proposal touches: witness pool size, placement, hosting 
 
 In this order:
 
-1. `keri-doctrine.md`: the domain spine (37 rules grouped by topic, the shibboleth table, the evidence standard). Rules 10-15 (#security) and 37 (#evidence-discipline) are this lens's core.
+1. `keri-doctrine.md`: the domain spine (38 rules grouped by topic, the shibboleth table, the evidence standard). Rules 10-15 (#security) and 37 (#evidence-discipline) are this lens's core.
 2. `reference/LEGEND.md`: the provenance markers. Chapter 11 is mostly [proposal] and [practice], and this lens lives or dies on keeping those apart from [spec].
 3. `review-house-style.md`: the shared adversarial disposition.
 4. `orchestrating-reviews.md`: the output contract (severity as adoption-obligation, confidence, `dedupe_key`, id prefixes, re-anchoring, the manifest schema).

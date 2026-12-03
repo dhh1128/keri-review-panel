@@ -26,7 +26,7 @@ This lens is load-bearing whenever a proposal touches: edges and edge operators;
 
 In this order, before forming any judgement:
 
-1. `keri-doctrine.md` — the domain spine: 37 rules grouped by topic, a shibboleth table, and the evidence standard. Doctrine rule 28 (#data) (correlation-resistance is layered), rule 25 (#data) (an ACDC is a node in a graph with typed edges), and doctrine section Evidence standard (#evidence-standard). The I2I/edge-operator tell is no longer a shibboleth row; it lives in chapter 07, section 10.5 (#edge-operators).
+1. `keri-doctrine.md` — the domain spine: 38 rules grouped by topic, a shibboleth table, and the evidence standard. Doctrine rule 29 (#data) (correlation-resistance is layered), rule 26 (#data) (an ACDC is a node in a graph with typed edges), and doctrine section Evidence standard (#evidence-standard). The I2I/edge-operator tell is no longer a shibboleth row; it lives in chapter 07, section 10.5 (#edge-operators).
 2. `reference/LEGEND.md` — the provenance-marker legend ([spec], [spec-next], [code], [proposal], [practice], [architect]); operator claims split across these markers more than most, so I mark each claim with the evidence it actually rests on.
 3. `review-house-style.md` — the adversarial disposition; steelman-before-you-strike; earn every finding; "nothing in my lens" is a valid report.
 4. `orchestrating-reviews.md` — the output contract: severity as adoption-obligation, confidence, `dedupe_key`, id prefix `KRT-`, re-anchoring, the manifest schema.
