@@ -1,5 +1,5 @@
 source:  keri-bible
-commit:  1a10440
-date:    2026-12-03
-subject: doctrine: new work targets KERI v2 and reads v1 (rule 25)
+commit:  71fca93
+date:    2026-12-08
+subject: Define which version "v1" and "v2" mean
 path:    /home/daniel/code/me/keri-bible
